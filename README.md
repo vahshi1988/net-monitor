@@ -1,5 +1,7 @@
 # net-monitor
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A tiny, dependency-free **live network usage monitor** for Linux (and Windows),
 plus a Wayland-native **desktop overlay** that pins its output to the KDE Plasma
 desktop background — like conky, but built for Wayland.
