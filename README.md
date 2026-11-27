@@ -91,3 +91,7 @@ Set environment variables before launch:
   (KWin on Plasma 6, wlroots-based compositors, etc.).
 - If `python3-gi-cairo` is missing, the overlay still runs but click-through is
   disabled (the box area absorbs clicks instead of passing them through).
+
+## License
+
+[MIT](LICENSE) © 2026 vahshi1988
