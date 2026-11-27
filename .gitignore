@@ -1,0 +1,5 @@
+# compiled monitor binary (build from net_monitor.cpp)
+/net_monitor
+/net_monitor.exe
+*.o
+__pycache__/
